@@ -1,2 +1,2 @@
-# smart-study
+index.html
 smart study website
